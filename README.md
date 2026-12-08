@@ -1,4 +1,4 @@
-# Experiment 4: Object Detection Using IR Sensor and Raspberry Pi 4 with Edge Computing
+# Experiment ___: Object Detection Using IR Sensor and Raspberry Pi 4 with Edge Computing
 ## Name:
 ## Reg No:
 # Aim
